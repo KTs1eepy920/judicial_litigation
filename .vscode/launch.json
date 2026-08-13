@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "单条舆情：逐步调试",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_single.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "args": [
+  "${workspaceFolder}/data/development/J004_debug.json",
+  "--debug-output",
+  "${workspaceFolder}/outputs/debug/J004_trace.json"
+]
+    }
+  ]
+}

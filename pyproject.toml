@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "judicial-litigation-tutorial"
+version = "0.1.0"
+description = "A teaching implementation of neural-symbolic judicial-litigation importance classification"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "pydantic>=2.10,<3",
+  "z3-solver>=4.13,<5",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<10",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/judicial_litigation"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
